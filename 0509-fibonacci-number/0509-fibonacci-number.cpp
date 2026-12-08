@@ -1,7 +1,7 @@
 class Solution {
 public:
 
-    int fun(int n){
+    int fib(int n){
         if(n==0){
             return 0;
         }
@@ -9,10 +9,7 @@ public:
             return 1;
         }
         else{
-            return fun(n-1)+fun(n-2);
+            return fib(n-1)+fib(n-2);
         }
-    }
-    int fib(int n) {
-        return fun(n);
     }
 };
