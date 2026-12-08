@@ -26,9 +26,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
 ## Two Pointers
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
