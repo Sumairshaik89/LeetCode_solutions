@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0001-two-sum) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2256-minimum-average-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
 ## Two Pointers
 |  |
@@ -49,4 +51,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2256-minimum-average-difference) |
+## Simulation
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
+## Combinatorics
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
+## Number Theory
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 <!---LeetCode Topics End-->
