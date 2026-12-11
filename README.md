@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
+| [3904-smallest-stable-index-ii](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2256-minimum-average-difference) |
+| [3904-smallest-stable-index-ii](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Simulation
 |  |
 | ------- |
