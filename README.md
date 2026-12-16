@@ -22,11 +22,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## String
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0020-valid-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -93,9 +95,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0134-gas-station) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
