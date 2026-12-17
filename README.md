@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0020-valid-parentheses) |
+| [0415-add-strings](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0415-add-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0415-add-strings) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
 ## Combinatorics
