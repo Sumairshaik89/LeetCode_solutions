@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0001-two-sum) |
 | [0134-gas-station](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0134-gas-station) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
@@ -94,18 +95,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Greedy
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0134-gas-station) |
+| [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
