@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0001-two-sum) |
 | [0134-gas-station](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0134-gas-station) |
+| [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0020-valid-parentheses) |
 | [0415-add-strings](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0415-add-strings) |
+| [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0415-add-strings](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+| [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
