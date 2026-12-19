@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+| [1387-sort-integers-by-the-power-value](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1387-sort-integers-by-the-power-value) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 ## Recursion
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
+| [1387-sort-integers-by-the-power-value](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1387-sort-integers-by-the-power-value) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0791-custom-sort-string](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0791-custom-sort-string) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
+| [1387-sort-integers-by-the-power-value](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1387-sort-integers-by-the-power-value) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
