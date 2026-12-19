@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0001-two-sum) |
 | [0791-custom-sort-string](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0791-custom-sort-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [0791-custom-sort-string](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0791-custom-sort-string) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -117,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0134-gas-station](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0134-gas-station) |
 | [0945-minimum-increment-to-make-array-unique](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0945-minimum-increment-to-make-array-unique) |
+| [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -127,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
 <!---LeetCode Topics End-->
