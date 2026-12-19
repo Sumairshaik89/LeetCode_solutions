@@ -3,7 +3,7 @@ public:
     int minSetSize(vector<int>& arr) {
         int n=arr.size();
 
-        map<int,int>mp;
+        unordered_map<int,int>mp;
 
         for(int i:arr){
             mp[i]++;
