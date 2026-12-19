@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1685-sum-of-absolute-differences-in-a-sorted-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1685-sum-of-absolute-differences-in-a-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2256-minimum-average-difference) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
 | [0791-custom-sort-string](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0791-custom-sort-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
