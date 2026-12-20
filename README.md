@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2256-minimum-average-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3904-smallest-stable-index-ii](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 ## String
 |  |
 | ------- |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -119,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1387-sort-integers-by-the-power-value](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1387-sort-integers-by-the-power-value) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2225-find-players-with-zero-or-one-losses) |
+| [2491-divide-players-into-teams-of-equal-skill](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting
