@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0509-fibonacci-number) |
 | [0539-minimum-time-difference](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0539-minimum-time-difference) |
@@ -161,4 +162,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
