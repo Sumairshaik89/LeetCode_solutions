@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2409-count-days-spent-together](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2409-count-days-spent-together) |
 | [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2221-find-triangular-sum-of-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Sumairshaik89/LeetCode_solutions/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
